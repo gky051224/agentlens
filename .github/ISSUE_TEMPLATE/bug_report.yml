@@ -1,0 +1,32 @@
+name: Bug Report
+description: Report a reproducible AgentLens bug.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps To Reproduce
+      description: Include the command, trace file shape, and output.
+      placeholder: |
+        1. Run `agentlens view`
+        2. See error...
+    validations:
+      required: true
+  - type: input
+    id: node
+    attributes:
+      label: Node.js Version
+      placeholder: "node -v"
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional Context
+

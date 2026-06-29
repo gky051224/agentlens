@@ -1,0 +1,5 @@
+{"id":"1","ts":"2026-01-01T00:00:00.000Z","type":"session.start","sessionId":"sample","name":"sample agent run","metadata":{"model":"gpt-5"}}
+{"id":"2","ts":"2026-01-01T00:00:01.000Z","type":"llm.message","sessionId":"sample","role":"assistant","content":"I need to inspect the failing test.","usage":{"input":1200,"output":88,"total":1288}}
+{"id":"3","ts":"2026-01-01T00:00:02.000Z","type":"tool.call","sessionId":"sample","name":"read_file","status":"ok","durationMs":31,"input":{"path":"test/context.test.js"},"output":{"bytes":712}}
+{"id":"4","ts":"2026-01-01T00:00:03.000Z","type":"tool.call","sessionId":"sample","name":"run_tests","status":"error","durationMs":1400,"input":{"command":"npm test"},"error":"Expected retry route to be selected"}
+{"id":"5","ts":"2026-01-01T00:00:05.000Z","type":"session.end","sessionId":"sample","status":"error","durationMs":5000}

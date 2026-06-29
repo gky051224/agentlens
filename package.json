@@ -1,0 +1,27 @@
+{
+  "name": "agentlens",
+  "version": "0.1.0",
+  "description": "Record, inspect, and visualize AI agent execution traces locally.",
+  "type": "module",
+  "bin": {
+    "agentlens": "./bin/agentlens.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "smoke": "node ./bin/agentlens.js demo --root ./.tmp-agentlens && node ./bin/agentlens.js report --root ./.tmp-agentlens && node ./bin/agentlens.js view --root ./.tmp-agentlens"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "debugger",
+    "observability",
+    "trace",
+    "llm",
+    "tool-calls"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}

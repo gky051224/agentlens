@@ -1,0 +1,20 @@
+name: Feature Request
+description: Suggest an improvement for AgentLens.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What agent-debugging problem should this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: What should AgentLens do?
+    validations:
+      required: true
+

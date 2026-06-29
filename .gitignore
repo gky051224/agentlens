@@ -1,0 +1,15 @@
+node_modules/
+coverage/
+dist/
+build/
+.turbo/
+.cache/
+
+.agentlens/
+.tmp-agentlens/
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
